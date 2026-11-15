@@ -327,6 +327,7 @@ input[type="range"].sb-range {
 .lib-rule { display: flex; align-items: center; gap: 14px; margin: 28px 0 18px; color: var(--muted); font: 700 12px var(--ui); letter-spacing: .12em; text-transform: uppercase; }
 .lib-rule::before, .lib-rule::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 .lib-shelf { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 20px; padding-bottom: 72px; }
+.lib-shelf[data-shelf] { grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); } /* category shelves keep card width when they hold few books */
 .book {
   position: relative; display: grid; grid-template-columns: 128px minmax(0, 1fr); gap: 20px;
   background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px; box-shadow: var(--shadow);

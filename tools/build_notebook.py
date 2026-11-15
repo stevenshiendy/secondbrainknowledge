@@ -9,6 +9,7 @@ Quiz and Mock exam tabs, and adds or refreshes the notebook's card on the home p
 Without a practice.json the page has the Walkthrough only, for notes meant just for reading.
 A "video" entry in notebook.json adds a Watch tab; its files live in notes/<video folder>/.
 A memorize.json in the pack adds a Memorize tab: one endless quiz per exam question (assets/memorize.js).
+"category" (with "category_name") puts the shelf card on its own shelf, such as "bible-study", instead of the main one.
 "tabs" adds more reading tabs, as [{"id", "label", "file"}], and "tab_label" renames the first.
 "lang" and "languages" ({"en": slug, "id": slug}) pair two packs of one notebook with an EN/ID switch;
 the first language listed holds the shelf card.
@@ -441,9 +442,18 @@ if languages and lang != next(iter(languages)):
     pass  # the shelf card belongs to the notebook's first language
 elif mine.search(index):
     index = mine.sub(lambda m: card, index)
-else:  # after the last book on the shelf
-    last = list(re.finditer(r'<article class="book".*?</article>', index, re.S))[-1]
-    index = index[: last.end()] + "\n    " + card + index[last.end():]
+else:  # after the last book on its shelf: the main shelf, or the shelf of its "category"
+    cat = meta.get("category")
+    if cat and f'data-shelf="{cat}"' not in index:  # first notebook of a new category: add its shelf
+        shelf = (f'  <div class="lib-rule" id="{esc(cat)}">{esc(meta.get("category_name", cat))}</div>\n'
+                 f'  <div class="lib-shelf" data-shelf="{esc(cat)}">\n  </div>\n')
+        index = index.replace("</main>", shelf + "</main>", 1)
+        index = index.replace("</nav>", f'<a href="#{esc(cat)}">{esc(meta.get("category_name", cat))}</a></nav>', 1)
+    opener = re.search(r'<div class="lib-shelf" data-shelf="%s">' % re.escape(cat) if cat else r'<div class="lib-shelf">', index)
+    end = index.index("\n  </div>", opener.end())
+    books = list(re.finditer(r'<article class="book".*?</article>', index[opener.end():end], re.S))
+    at = opener.end() + (books[-1].end() if books else 0)
+    index = index[:at] + "\n    " + card + index[at:]
 (SITE / "index.html").write_text(index)
 print("built %s: %d chapters, %d flashcards, %d quiz questions, %d mock questions"
       % (href, len(chapters) - n_back, len(cards), n_q, len(data["mock"])))
