@@ -119,5 +119,15 @@ window.SB_DOWNLOADS = {
    "bytes": 3480606
   },
   "media": []
+ },
+ "2026-11-15-still-got-that-spark": {
+  "pdf": {
+   "href": "notes/pdf/2026-11-15-still-got-that-spark.pdf",
+   "name": "Still Got That Spark Notebook.pdf",
+   "title": "Still Got That Spark Notebook",
+   "pages": 52,
+   "bytes": 1769332
+  },
+  "media": []
  }
 };

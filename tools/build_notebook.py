@@ -164,6 +164,8 @@ head = re.sub(r"<title>.*?</title>", lambda m: "<title>%s · SECONDBRAIN</title>
 head = re.sub(r'<meta name="description" content="[^"]*">',
               lambda m: '<meta name="description" content="%s">' % esc(meta.get("shelf_blurb", title)), head)
 head = head.replace('<html lang="en">', '<html lang="%s">' % esc(lang))
+if 'class="verse' in walk_all:  # sermon notebooks quote Scripture in .verse blocks
+    head = head.replace('<link rel="stylesheet" href="../assets/book.css">', '<link rel="stylesheet" href="../assets/book.css">\n<link rel="stylesheet" href="../assets/scripture.css">')
 if languages:
     primary, first = next(iter(languages.values())), next(iter(languages))
     if lang == first:  # the shelf links here; go straight to the language this reader chose last time
