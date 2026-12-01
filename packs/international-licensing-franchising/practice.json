@@ -8,6 +8,9 @@
   "s9": "Sessions 9–10 · Franchising basics",
   "s11": "Sessions 11–12 · Franchise development",
   "s13": "Sessions 13–14 · Franchise law",
+  "s15": "Sessions 15–16 · Franchise relationships",
+  "s17": "Sessions 17–18 · Alliance basics",
+  "s19": "Sessions 19–20 · Building alliances",
   "abbreviations": "Abbreviations"
  },
  "flashcards": [
@@ -1132,6 +1135,251 @@
    "back": "Successes: Disney, ARM, Domino's India. Failure: Burgerim."
   },
   {
+   "deck": "s15",
+   "week": 15,
+   "chapter": "s15-franchise-relationships",
+   "front": "The five categories of franchise relationship challenges",
+   "back": "Communication, performance, autonomy vs. control, territory and financial."
+  },
+  {
+   "deck": "s15",
+   "week": 15,
+   "chapter": "s15-franchise-relationships",
+   "front": "Examples of a communication challenge in a franchise",
+   "back": "Lack of support and unclear expectations."
+  },
+  {
+   "deck": "s15",
+   "week": 15,
+   "chapter": "s15-franchise-relationships",
+   "front": "The challenge category for disagreements over marketing or pricing",
+   "back": "Autonomy vs. control."
+  },
+  {
+   "deck": "s15",
+   "week": 15,
+   "chapter": "s15-franchise-relationships",
+   "front": "Examples of a territory challenge",
+   "back": "Encroachment or unfair competition."
+  },
+  {
+   "deck": "s15",
+   "week": 15,
+   "chapter": "s15-franchise-relationships",
+   "front": "The five conflict resolution strategies",
+   "back": "Proactive communication, mediation, internal grievance system, arbitration clause and early warning systems."
+  },
+  {
+   "deck": "s15",
+   "week": 15,
+   "chapter": "s15-franchise-relationships",
+   "front": "Mediation vs. arbitration clause",
+   "back": "Mediation: a third party helps the sides reach mutual agreement. Arbitration clause: contractual resolution outside court."
+  },
+  {
+   "deck": "s15",
+   "week": 15,
+   "chapter": "s15-franchise-relationships",
+   "front": "What early warning systems monitor",
+   "back": "Key performance indicators (KPIs) and franchisee health signals."
+  },
+  {
+   "deck": "s15",
+   "week": 15,
+   "chapter": "s15-franchise-relationships",
+   "front": "The session's key line on contracts and trust",
+   "back": "Strong contracts help, but trust and communication solve problems before they escalate."
+  },
+  {
+   "deck": "s15",
+   "week": 15,
+   "chapter": "s15-franchise-relationships",
+   "front": "Brand consistency equals…",
+   "back": "Consumer trust."
+  },
+  {
+   "deck": "s15",
+   "week": 15,
+   "chapter": "s15-franchise-relationships",
+   "front": "The five areas a franchisor keeps consistent",
+   "back": "Visual identity; customer service standards; product or service quality; marketing tone and messaging; store ambiance and layout."
+  },
+  {
+   "deck": "s15",
+   "week": 15,
+   "chapter": "s15-franchise-relationships",
+   "front": "The five tools that support brand consistency",
+   "back": "Operations manual, training programs, mystery shoppers and audits, centralized supply chain, digital dashboards."
+  },
+  {
+   "deck": "s15",
+   "week": 15,
+   "chapter": "s15-franchise-relationships",
+   "front": "Starbucks: challenge, solution and result",
+   "back": "Keeping one brand experience in 80+ countries; standardized training, centralized procurement and layout guidelines, local variations such as matcha in Japan; a globally trusted brand."
+  },
+  {
+   "deck": "s17",
+   "week": 17,
+   "chapter": "s17-alliance-basics",
+   "front": "Definition of a strategic alliance",
+   "back": "A formal agreement between two or more companies to pursue a set of agreed objectives while remaining independent organizations."
+  },
+  {
+   "deck": "s17",
+   "week": 17,
+   "chapter": "s17-alliance-basics",
+   "front": "The four purposes of a strategic alliance",
+   "back": "Access new markets; share risks and resources; accelerate innovation or product development; improve competitiveness."
+  },
+  {
+   "deck": "s17",
+   "week": 17,
+   "chapter": "s17-alliance-basics",
+   "front": "Equity vs. non-equity alliance in one line each",
+   "back": "Equity: one company buys an ownership share in the partner. Non-equity: a contract with no ownership."
+  },
+  {
+   "deck": "s17",
+   "week": 17,
+   "chapter": "s17-alliance-basics",
+   "front": "Equity alliance on control, risk sharing and duration",
+   "back": "Higher control, more balanced risk, usually longer-term."
+  },
+  {
+   "deck": "s17",
+   "week": 17,
+   "chapter": "s17-alliance-basics",
+   "front": "Non-equity alliance on control, risk sharing and duration",
+   "back": "Limited or contractual control, often asymmetric risk, short or project-based."
+  },
+  {
+   "deck": "s17",
+   "week": 17,
+   "chapter": "s17-alliance-basics",
+   "front": "Toyota and Tesla: year, investment and product",
+   "back": "2010; Toyota invested USD 50 million; the RAV4 EV with Tesla's powertrain."
+  },
+  {
+   "deck": "s17",
+   "week": 17,
+   "chapter": "s17-alliance-basics",
+   "front": "What Toyota and Tesla each gained",
+   "back": "Toyota gained EV insights; Tesla gained capital and credibility."
+  },
+  {
+   "deck": "s17",
+   "week": 17,
+   "chapter": "s17-alliance-basics",
+   "front": "Starbucks and PepsiCo: who brought what",
+   "back": "Starbucks brought the coffee; PepsiCo brought global distribution. Result: bottled Frappuccino in supermarkets without Starbucks factories."
+  },
+  {
+   "deck": "s17",
+   "week": 17,
+   "chapter": "s17-alliance-basics",
+   "front": "The five key success factors of an alliance",
+   "back": "Shared goals, clear roles, trust and transparency, effective governance, exit strategy."
+  },
+  {
+   "deck": "s17",
+   "week": 17,
+   "chapter": "s17-alliance-basics",
+   "front": "What 'effective governance' means in the success factors",
+   "back": "Joint steering committees or review boards."
+  },
+  {
+   "deck": "s19",
+   "week": 19,
+   "chapter": "s19-building-alliance",
+   "front": "Why alliances fail, according to Sessions 19–20",
+   "back": "Poor partner fit, not bad intentions: misaligned goals cause conflict and inefficiency; unclear commitments mean results are not delivered."
+  },
+  {
+   "deck": "s19",
+   "week": 19,
+   "chapter": "s19-building-alliance",
+   "front": "The four partner-matching challenges",
+   "back": "Poor partner fit, misaligned strategic goals, unclear resource commitments, weak strategic matching."
+  },
+  {
+   "deck": "s19",
+   "week": 19,
+   "chapter": "s19-building-alliance",
+   "front": "The five partner selection criteria",
+   "back": "Strategic fit, complementary strengths, cultural compatibility, reputation and trust, long-term vision."
+  },
+  {
+   "deck": "s19",
+   "week": 19,
+   "chapter": "s19-building-alliance",
+   "front": "Starbucks and Tata: deal and lesson",
+   "back": "A 2012 50:50 joint venture in India; combine complementary capabilities around compatible long-term objectives."
+  },
+  {
+   "deck": "s19",
+   "week": 19,
+   "chapter": "s19-building-alliance",
+   "front": "Strategic drift",
+   "back": "Misunderstood goals making partners pull in different directions."
+  },
+  {
+   "deck": "s19",
+   "week": 19,
+   "chapter": "s19-building-alliance",
+   "front": "Goal compatibility vs. goal identity",
+   "back": "Partners may have different motivations if they translate into shared, measurable objectives; compatibility matters more than identity."
+  },
+  {
+   "deck": "s19",
+   "week": 19,
+   "chapter": "s19-building-alliance",
+   "front": "The four steps from shared goals to execution",
+   "back": "Define, commit, measure, resolve."
+  },
+  {
+   "deck": "s19",
+   "week": 19,
+   "chapter": "s19-building-alliance",
+   "front": "The dispute escalation path",
+   "back": "Managers → senior management → steering committee → mediation."
+  },
+  {
+   "deck": "s19",
+   "week": 19,
+   "chapter": "s19-building-alliance",
+   "front": "The four resource types partners align",
+   "back": "Financial, human, technology, infrastructure."
+  },
+  {
+   "deck": "s19",
+   "week": 19,
+   "chapter": "s19-building-alliance",
+   "front": "Why governance matters (three reasons)",
+   "back": "It clarifies decision-making, reduces ambiguity and conflict, and protects both sides' interests."
+  },
+  {
+   "deck": "s19",
+   "week": 19,
+   "chapter": "s19-building-alliance",
+   "front": "The four governance mechanisms",
+   "back": "Joint steering committees, clear exit clauses, performance reviews and reporting, formal conflict resolution protocols."
+  },
+  {
+   "deck": "s19",
+   "week": 19,
+   "chapter": "s19-building-alliance",
+   "front": "The three trust-building practices",
+   "back": "Transparency, accountability, cultural respect."
+  },
+  {
+   "deck": "s19",
+   "week": 19,
+   "chapter": "s19-building-alliance",
+   "front": "How governance and trust relate",
+   "back": "They are complements: governance provides structure, trust makes that structure work."
+  },
+  {
    "deck": "abbreviations",
    "week": 1,
    "chapter": "start-here",
@@ -1177,6 +1425,14 @@
    "chapter": "start-here",
    "front": "EUIPO",
    "back": "European Union Intellectual Property Office: the governing body for the EU IP Directive and Regulations",
+   "quizzable": false
+  },
+  {
+   "deck": "abbreviations",
+   "week": 1,
+   "chapter": "start-here",
+   "front": "EV",
+   "back": "Electric vehicle",
    "quizzable": false
   },
   {
@@ -1239,6 +1495,14 @@
    "deck": "abbreviations",
    "week": 1,
    "chapter": "start-here",
+   "front": "KPI",
+   "back": "Key performance indicator: a measure used to track performance",
+   "quizzable": false
+  },
+  {
+   "deck": "abbreviations",
+   "week": 1,
+   "chapter": "start-here",
    "front": "LMS",
    "back": "Learning management system: where the sample franchise agreement for the Sessions 13–14 assignment is distributed",
    "quizzable": false
@@ -1255,8 +1519,32 @@
    "deck": "abbreviations",
    "week": 1,
    "chapter": "start-here",
+   "front": "OKR",
+   "back": "Objectives and key results: a goal-setting and tracking tool used in alliance planning",
+   "quizzable": false
+  },
+  {
+   "deck": "abbreviations",
+   "week": 1,
+   "chapter": "start-here",
+   "front": "R&D",
+   "back": "Research and development",
+   "quizzable": false
+  },
+  {
+   "deck": "abbreviations",
+   "week": 1,
+   "chapter": "start-here",
    "front": "SEP",
    "back": "Standard-essential patent: a patent on technology a standard requires, such as Qualcomm's patents for 4G LTE",
+   "quizzable": false
+  },
+  {
+   "deck": "abbreviations",
+   "week": 1,
+   "chapter": "start-here",
+   "front": "SMART",
+   "back": "Specific, measurable, achievable, relevant, time-bound (objectives)",
    "quizzable": false
   },
   {
@@ -1305,6 +1593,14 @@
    "chapter": "start-here",
    "front": "USA",
    "back": "United States of America",
+   "quizzable": false
+  },
+  {
+   "deck": "abbreviations",
+   "week": 1,
+   "chapter": "start-here",
+   "front": "USD",
+   "back": "United States dollar",
    "quizzable": false
   },
   {
@@ -2372,6 +2668,331 @@
    ],
    "answer": 2,
    "why": "Sessions 11–12 ask which of direct, master or area development a brand used, why it fit, and an alternative."
+  },
+  {
+   "week": 15,
+   "chapter": "s15-franchise-relationships",
+   "q": "A franchisee and franchisor disagree over local pricing. Which challenge category is this?",
+   "options": [
+    "Territory",
+    "Autonomy vs. control",
+    "Performance",
+    "Communication"
+   ],
+   "answer": 1,
+   "why": "The slides place disagreements over marketing or pricing under autonomy vs. control."
+  },
+  {
+   "week": 15,
+   "chapter": "s15-franchise-relationships",
+   "q": "A new outlet opens very close to an existing franchisee. Which challenge category does this fall under?",
+   "options": [
+    "Financial",
+    "Performance",
+    "Communication",
+    "Territory"
+   ],
+   "answer": 3,
+   "why": "Encroachment and unfair competition are territory issues."
+  },
+  {
+   "week": 15,
+   "chapter": "s15-franchise-relationships",
+   "q": "Which approach uses a third party to help both sides reach mutual agreement?",
+   "options": [
+    "Mediation",
+    "Arbitration clause",
+    "Internal grievance system",
+    "Early warning system"
+   ],
+   "answer": 0,
+   "why": "Mediation is a third party helping reach mutual agreement; an arbitration clause resolves the dispute contractually outside court."
+  },
+  {
+   "week": 15,
+   "chapter": "s15-franchise-relationships",
+   "q": "Monitoring KPIs and franchisee health signals describes which strategy?",
+   "options": [
+    "Proactive communication",
+    "Internal grievance system",
+    "Early warning systems",
+    "Mediation"
+   ],
+   "answer": 2,
+   "why": "Early warning systems monitor key performance indicators (KPIs) and franchisee health signals."
+  },
+  {
+   "week": 15,
+   "chapter": "s15-franchise-relationships",
+   "q": "According to Sessions 15–16, brand consistency equals:",
+   "options": [
+    "Lower operating cost",
+    "Higher royalties",
+    "Legal protection",
+    "Consumer trust"
+   ],
+   "answer": 3,
+   "why": "The slides state brand consistency = consumer trust."
+  },
+  {
+   "week": 15,
+   "chapter": "s15-franchise-relationships",
+   "q": "Which is a TOOL for brand consistency rather than an AREA to keep consistent?",
+   "options": [
+    "Visual identity",
+    "Mystery shoppers and audits",
+    "Store ambiance and layout",
+    "Marketing tone and messaging"
+   ],
+   "answer": 1,
+   "why": "Mystery shoppers and audits are one of the five tools; the others are areas to keep consistent."
+  },
+  {
+   "week": 15,
+   "chapter": "s15-franchise-relationships",
+   "q": "Starbucks selling matcha drinks in Japan illustrates:",
+   "options": [
+    "Localization without altering core identity",
+    "Loss of brand control",
+    "A non-equity alliance",
+    "A territory dispute"
+   ],
+   "answer": 0,
+   "why": "Local product variations were allowed as long as they did not alter Starbucks' core identity."
+  },
+  {
+   "week": 15,
+   "chapter": "s15-franchise-relationships",
+   "q": "Which statement matches the slides' view of contracts in franchising?",
+   "options": [
+    "Contracts alone prevent disputes",
+    "Franchising is purely legal",
+    "Strong contracts help, but trust and communication solve problems before they escalate",
+    "Arbitration should replace communication"
+   ],
+   "answer": 2,
+   "why": "The slides say franchising is relational and trust and communication stop problems escalating."
+  },
+  {
+   "week": 17,
+   "chapter": "s17-alliance-basics",
+   "q": "What separates a strategic alliance from a merger, according to the definition?",
+   "options": [
+    "There is a formal agreement",
+    "The partners remain independent organizations",
+    "There are two or more companies",
+    "They pursue agreed objectives"
+   ],
+   "answer": 1,
+   "why": "The definition ends with 'while remaining independent organizations'; the other features do not separate it from a merger."
+  },
+  {
+   "week": 17,
+   "chapter": "s17-alliance-basics",
+   "q": "Toyota investing USD 50 million in Tesla is an example of:",
+   "options": [
+    "A non-equity alliance",
+    "A franchise",
+    "An equity alliance",
+    "A licensing agreement"
+   ],
+   "answer": 2,
+   "why": "Buying an ownership share makes it an equity alliance."
+  },
+  {
+   "week": 17,
+   "chapter": "s17-alliance-basics",
+   "q": "Starbucks and PepsiCo's bottled Frappuccino partnership is:",
+   "options": [
+    "A non-equity alliance",
+    "An equity alliance",
+    "A joint venture",
+    "An acquisition"
+   ],
+   "answer": 0,
+   "why": "It was a contract for bottling and distribution with no ownership shared."
+  },
+  {
+   "week": 17,
+   "chapter": "s17-alliance-basics",
+   "q": "Compared with a non-equity alliance, an equity alliance typically has:",
+   "options": [
+    "Lower control and shorter duration",
+    "No investment requirement",
+    "Asymmetric risk",
+    "Higher control and more balanced risk sharing"
+   ],
+   "answer": 3,
+   "why": "Equity alliances bring higher control, more balanced risk and usually a longer term."
+  },
+  {
+   "week": 17,
+   "chapter": "s17-alliance-basics",
+   "q": "Which is NOT one of the four purposes of strategic alliances in the slides?",
+   "options": [
+    "Access new markets",
+    "Avoid all regulation",
+    "Share risks and resources",
+    "Improve competitiveness"
+   ],
+   "answer": 1,
+   "why": "The four are new markets, shared risks and resources, faster innovation and competitiveness."
+  },
+  {
+   "week": 17,
+   "chapter": "s17-alliance-basics",
+   "q": "Joint steering committees or review boards belong to which success factor?",
+   "options": [
+    "Exit strategy",
+    "Clear roles",
+    "Effective governance",
+    "Shared goals"
+   ],
+   "answer": 2,
+   "why": "The slides define effective governance as joint steering committees or review boards."
+  },
+  {
+   "week": 17,
+   "chapter": "s17-alliance-basics",
+   "q": "The Toyota and Tesla alliance eventually ended. What do the slides conclude?",
+   "options": [
+    "It gave both sides a boost: EV insights for Toyota, capital and credibility for Tesla",
+    "It was a total failure",
+    "Toyota acquired Tesla",
+    "Tesla lost its battery technology"
+   ],
+   "answer": 0,
+   "why": "Though it ended, both sides gained."
+  },
+  {
+   "week": 17,
+   "chapter": "s17-alliance-basics",
+   "q": "'Defined conditions for termination or buy-out' describes which success factor?",
+   "options": [
+    "Clear roles",
+    "Trust and transparency",
+    "Shared goals",
+    "Exit strategy"
+   ],
+   "answer": 3,
+   "why": "An exit strategy defines the conditions for termination or buy-out."
+  },
+  {
+   "week": 19,
+   "chapter": "s19-building-alliance",
+   "q": "According to Sessions 19–20, alliances mostly fail because of:",
+   "options": [
+    "Bad intentions",
+    "Poor partner fit",
+    "Too much governance",
+    "Too much trust"
+   ],
+   "answer": 1,
+   "why": "Alliances fail not because of bad intentions but because of poor partner fit."
+  },
+  {
+   "week": 19,
+   "chapter": "s19-building-alliance",
+   "q": "'Do they offer capabilities we lack?' tests which partner selection criterion?",
+   "options": [
+    "Strategic fit",
+    "Cultural compatibility",
+    "Complementary strengths",
+    "Long-term vision"
+   ],
+   "answer": 2,
+   "why": "Complementary strengths asks whether the partner offers capabilities we lack."
+  },
+  {
+   "week": 19,
+   "chapter": "s19-building-alliance",
+   "q": "Partners pulling in different directions because goals were misunderstood is called:",
+   "options": [
+    "Strategic drift",
+    "Encroachment",
+    "Opportunism",
+    "Brand dilution"
+   ],
+   "answer": 0,
+   "why": "The slides call this strategic drift."
+  },
+  {
+   "week": 19,
+   "chapter": "s19-building-alliance",
+   "q": "Which joint planning tools do the slides name for aligning goals?",
+   "options": [
+    "SWOT, PESTEL and the 4Ps",
+    "Manuals, training and audits",
+    "Royalties, fees and audits",
+    "OKRs, dashboards and alliance scorecards"
+   ],
+   "answer": 3,
+   "why": "OKRs (objectives and key results), dashboards and alliance scorecards."
+  },
+  {
+   "week": 19,
+   "chapter": "s19-building-alliance",
+   "q": "A distributor promises 100 salespeople and delivers 20. Which matching challenge is this?",
+   "options": [
+    "Poor partner fit",
+    "Unclear resource commitments",
+    "Weak strategic matching",
+    "Misaligned strategic goals"
+   ],
+   "answer": 1,
+   "why": "Commitments that are not delivered are unclear resource commitments; they must be measurable, documented and monitored."
+  },
+  {
+   "week": 19,
+   "chapter": "s19-building-alliance",
+   "q": "What is the lesson of the Starbucks and Tata joint venture?",
+   "options": [
+    "Pick the largest partner available",
+    "Combine complementary capabilities around compatible long-term objectives",
+    "Avoid equity in emerging markets",
+    "Let one partner control all decisions"
+   ],
+   "answer": 1,
+   "why": "Starbucks brought brand and retail know-how, Tata local knowledge and infrastructure."
+  },
+  {
+   "week": 19,
+   "chapter": "s19-building-alliance",
+   "q": "Which is NOT one of the three trust-building practices?",
+   "options": [
+    "Transparency",
+    "Accountability",
+    "Exclusivity",
+    "Cultural respect"
+   ],
+   "answer": 2,
+   "why": "The three are transparency, accountability and cultural respect."
+  },
+  {
+   "week": 19,
+   "chapter": "s19-building-alliance",
+   "q": "How do the slides describe governance and trust?",
+   "options": [
+    "Trust replaces contracts",
+    "Governance alone guarantees success",
+    "They are the same thing",
+    "They are complements: governance provides structure, trust makes it work"
+   ],
+   "answer": 3,
+   "why": "Contracts cannot anticipate every situation and trust alone cannot protect against every risk."
+  },
+  {
+   "week": 19,
+   "chapter": "s19-building-alliance",
+   "q": "Which governance mechanism sets milestones, KPIs and reporting cycles?",
+   "options": [
+    "Performance reviews and reporting",
+    "Clear exit clauses",
+    "Joint steering committees",
+    "Formal conflict resolution protocols"
+   ],
+   "answer": 0,
+   "why": "Performance reviews and reporting track each party's contribution and flag issues early."
   }
  ],
  "mock_exam": {

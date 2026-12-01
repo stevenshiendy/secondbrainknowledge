@@ -105,8 +105,8 @@ window.SB_DOWNLOADS = {
    "href": "notes/pdf/international-licensing-franchising.pdf",
    "name": "International Licensing, Franchising & Strategic Alliances Notebook.pdf",
    "title": "International Licensing, Franchising & Strategic Alliances Notebook",
-   "pages": 132,
-   "bytes": 2733943
+   "pages": 158,
+   "bytes": 3183110
   },
   "media": []
  },

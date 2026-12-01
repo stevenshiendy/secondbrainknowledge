@@ -87,3 +87,21 @@ The slides use these without expanding them; the glossary gives the standard exp
 
 - The YouTube videos linked on each sources slide (not in the folder).
 - No files were skipped. There were no student materials, cover sheets or personal details in the folder.
+
+## Sessions 15–20 tab (added 2026-12-01)
+
+The Sessions 15–20 tab (`sessions-15-20.html`) and its practice items were built from three more decks in the course folder:
+
+- `20250703174450_Sesi 15-16.pptx`: Managing Franchise Relationships (12 slides; a second copy named "(1)" is identical)
+- `20250703174520_Sesi 17-18.pptx`: Introduction to Strategic Alliances (14 slides; the 174533 copy is identical)
+- `(1)20250703174549_Sesi 19-20-20261124154706.pptx`: Building a Successful Alliance, newer version (19 slides). It keeps every slide of the older 14-slide copy and adds worked examples: the four partner-matching challenges, the EV charging and food-distribution illustrations (labelled hypothetical on the slides), the Starbucks and Tata joint venture, and governance and trust as complements.
+
+| Chapter id | Built from |
+|---|---|
+| s15-franchise-relationships | Sessions 15–16, slides 3–11 (slide 11: assignment) |
+| s17-alliance-basics | Sessions 17–18, slides 3–13 (slide 13: assignment) |
+| s19-building-alliance | Sessions 19–20 (newer deck), slides 3–18 (slide 18: assignment) |
+
+- **Not spelled out on the slides:** KPI, OKR, EV, R&D and SMART; the glossary gives the standard expansion.
+- **Mediation vs. arbitration.** The slides define an arbitration clause only as "contractual resolution outside court"; the book does not add that arbitration is usually binding.
+- **Not used:** the YouTube videos on the sources slides.

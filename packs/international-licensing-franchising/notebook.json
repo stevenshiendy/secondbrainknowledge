@@ -5,7 +5,14 @@
   "course_code": "ENPR6305032",
   "course_name": "International Licens­ing, Fran­chising & Strategic Alliances",
   "institution": "BINUS University",
-  "covers": "Sessions 1–14",
+  "covers": "Sessions 1–20",
   "cover": "c-clay",
-  "shelf_blurb": "All fourteen sessions of International Licensing, Franchising & Strategic Alliances, from the four market entry strategies through licensing and franchising to their contracts and laws, with the Disney, ARM, Apple vs. Qualcomm and Burgerim cases, 160 flashcards plus 25 abbreviations, an 80-question quiz and a mock exam."
+  "shelf_blurb": "All twenty sessions of International Licensing, Franchising & Strategic Alliances, from the four market entry strategies through licensing and franchising to their contracts and laws, then franchise relationships and strategic alliances in a separate Sessions 15–20 tab, with the Disney, ARM, Apple vs. Qualcomm, Burgerim, Toyota and Tesla and Starbucks cases, 195 flashcards plus 31 abbreviations, a 105-question quiz and a mock exam.",
+  "tabs": [
+    {
+      "id": "sessions-15-20",
+      "label": "Sessions 15–20",
+      "file": "sessions-15-20.html"
+    }
+  ]
 }
