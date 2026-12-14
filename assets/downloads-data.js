@@ -120,6 +120,16 @@ window.SB_DOWNLOADS = {
   },
   "media": []
  },
+ "crisis-management": {
+  "pdf": {
+   "href": "notes/pdf/crisis-management.pdf",
+   "name": "Crisis Management Notebook.pdf",
+   "title": "Crisis Management Notebook",
+   "pages": 117,
+   "bytes": 2350362
+  },
+  "media": []
+ },
  "2026-11-15-still-got-that-spark": {
   "pdf": {
    "href": "notes/pdf/2026-11-15-still-got-that-spark.pdf",
