@@ -116,7 +116,7 @@ window.SB_DOWNLOADS = {
    "name": "International Business Environment Notebook.pdf",
    "title": "International Business Environment Notebook",
    "pages": 220,
-   "bytes": 5855896
+   "bytes": 5860974
   },
   "media": []
  },
