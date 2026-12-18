@@ -79,10 +79,13 @@ Slide text was extracted from every deck, and every slide that holds an exhibit 
 - The icebreaker questions are reproduced but not answered, since the slides give no answers.
 - No student work, group presentations or personal details are in the folder.
 
-## Sessions 8–13 tab (added 2026-12-18)
+## Sessions 8–13 tab (added 2026-12-18, rebuilt the same day)
 
-Built for an essay pop quiz (five questions, one on finance) from six more decks: Session 8 (Control, Gaspar Ch 9), Session 9 (Organization, Ch 10), Session 10 (Global HRM, Ch 11) from the course folder, and Session 11 (Global Marketing, Ch 12), Session 12 (Global Operations and Supply-Chain Management, Ch 13) and Session 13 (Global Finance & Accounting, Ch 14–15), uploaded separately. Slide text was extracted and the exhibits drawn as pictures (12.3, 12.5, 13.1, 14.2, 14.3, 14.4, 14.7) and the formula images (NPV, ICAPM) were read by eye. The model essay answers restate the slides; the NPV and WACC numbers in the formula box are an illustration, labelled as such. No practice items were added for these sessions.
+A study guide for the second half of the course, built from six decks: Session 8 (Control, Gaspar Ch 9), Session 9 (Organization, Ch 10) and Session 10 (Global HRM, Ch 11) from the course folder, and Session 11 (Global Marketing, Ch 12), Session 12 (Global Operations and Supply-Chain Management, Ch 13) and Session 13 (Global Finance & Accounting, Ch 14–15), uploaded separately. Slide text was extracted, and the exhibits shown as pictures (9.1, 9.2, 10.1–10.11, 12.3, 12.4, 12.5, 13.1–13.3, 14.2–14.4, 14.7) and the formula images (NPV, ICAPM) were read by eye and redrawn. Every claim is cited in line to the textbook exhibit or the slide ("slides S9, slide 18").
 
+- **Worked examples.** The "Finance step by step" chapter and the illustration box in the capital budgeting chapter use invented round numbers (an NPV project, a WACC, CAPM inputs, an Indonesian importer's USD 100,000 hedge). They are labelled as illustrations; the formulas and definitions are the slides'.
+- **Teaching shapes.** The product life cycle curve and the Miles and Snow axis show shape only, not data.
+- **Practice essay answers** (appendix) restate the chapters; no practice.json items were added for these sessions.
 - **Session 13, slide 11** repeats Session 12's make-or-buy definitions under the title "Hedging Foreign Exchange Risk with Derivatives (3 of 6)"; it has no finance content.
 - **Session 13, slide 20** says that on open account "the exporter pays upon the receipt"; the importer pays, and the tab says so.
 - **Session 13, slide 41** lists the Session 12 video ("AI in Supply Chain and Logistics") as its reference.
