@@ -115,8 +115,8 @@ window.SB_DOWNLOADS = {
    "href": "notes/pdf/international-business-environment.pdf",
    "name": "International Business Environment Notebook.pdf",
    "title": "International Business Environment Notebook",
-   "pages": 215,
-   "bytes": 5732087
+   "pages": 220,
+   "bytes": 5855896
   },
   "media": []
  },
