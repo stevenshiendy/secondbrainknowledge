@@ -78,3 +78,13 @@ Slide text was extracted from every deck, and every slide that holds an exhibit 
 - Exhibit 1.1 and Exhibit 1.4 (world maps) are described in words only.
 - The icebreaker questions are reproduced but not answered, since the slides give no answers.
 - No student work, group presentations or personal details are in the folder.
+
+## Sessions 8–13 tab (added 2026-12-18)
+
+Built for an essay pop quiz (five questions, one on finance) from six more decks: Session 8 (Control, Gaspar Ch 9), Session 9 (Organization, Ch 10), Session 10 (Global HRM, Ch 11) from the course folder, and Session 11 (Global Marketing, Ch 12), Session 12 (Global Operations and Supply-Chain Management, Ch 13) and Session 13 (Global Finance & Accounting, Ch 14–15), uploaded separately. Slide text was extracted and the exhibits drawn as pictures (12.3, 12.5, 13.1, 14.2, 14.3, 14.4, 14.7) and the formula images (NPV, ICAPM) were read by eye. The model essay answers restate the slides; the NPV and WACC numbers in the formula box are an illustration, labelled as such. No practice items were added for these sessions.
+
+- **Session 13, slide 11** repeats Session 12's make-or-buy definitions under the title "Hedging Foreign Exchange Risk with Derivatives (3 of 6)"; it has no finance content.
+- **Session 13, slide 20** says that on open account "the exporter pays upon the receipt"; the importer pays, and the tab says so.
+- **Session 13, slide 41** lists the Session 12 video ("AI in Supply Chain and Logistics") as its reference.
+- **Eurobonds** are defined as printed on slide 21 (sold outside the home country in the home country's currency).
+- **Session 9, hybrid structure**: the slides give no advantages or disadvantages list; the tab says so.

@@ -5,14 +5,19 @@
   "course_code": "ENPR6302032",
   "course_name": "International Business Environ­ment",
   "institution": "BINUS University",
-  "covers": "Sessions 1–7",
+  "covers": "Sessions 1–13",
   "cover": "c-sea",
-  "shelf_blurb": "All seven sessions of International Business Environment, from globalization in the COVID era, trade theory and exchange rates to culture, law, ethics and entry strategies, with 190 flashcards plus 46 abbreviations, a 74-question quiz and a mock exam with easy answers and pictures.",
+  "shelf_blurb": "All thirteen sessions of International Business Environment, from globalization in the COVID era, trade theory and exchange rates to culture, law, ethics and entry strategies, with 190 flashcards plus 46 abbreviations, a 74-question quiz and a mock exam with easy answers and pictures, then control, organization, HRM, marketing, operations and finance in a Sessions 8–13 tab built for the essay pop quiz, with a model essay answer for every session.",
   "tabs": [
     {
       "id": "easy",
       "label": "Easy answers",
       "file": "easy-answers.html"
+    },
+    {
+      "id": "sessions-8-13",
+      "label": "Sessions 8–13",
+      "file": "sessions-8-13.html"
     }
   ]
 }
